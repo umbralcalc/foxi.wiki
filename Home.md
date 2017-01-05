@@ -1,1 +1,1 @@
-**foxi** - Forecast Observations and their eXpected Information
+**foxi** - Futuristic Observations and their eXpected Information
